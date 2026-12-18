@@ -2,7 +2,7 @@
 
 태극 이중진법 바이오 채점 엔진 × CellGemma 전수 GT 검증 — 50세포주 확정 연구
 
-* **Papers:** [한국어 논문](./paper/bio-taegeuk-cellgemma-gt.md) 
+* **Papers:** [한국어 논문](./paper/bio-taegeuk-cellgemma-gt.md) | [English Paper](./paper/bio-taegeuk-cellgemma-gt-en.md)
 
 ## 핵심 결론 (논문 초록 요약)
 
