@@ -1,0 +1,30 @@
+{
+ "n_cells": 50,
+ "n_cells_metrics": 50,
+ "taegeuk": {
+  "pos": "49/49",
+  "mean": 0.0818,
+  "median": 0.0853,
+  "sd": 0.0233,
+  "min": 0.0201,
+  "max": 0.1216
+ },
+ "cellgemma": {
+  "pos": "46/49",
+  "mean": 0.0505,
+  "sd": 0.04,
+  "min": -0.0927,
+  "max": 0.1435
+ },
+ "combined": {
+  "pos": "47/49",
+  "mean": 0.075
+ },
+ "taegeuk_beats_cg": "40/49",
+ "pooled": {
+  "n_conditions": 54034,
+  "taegeuk": 0.0666,
+  "cellgemma": 0.0678,
+  "combined": 0.0865
+ }
+}

@@ -1,0 +1,32 @@
+{
+ "cut0.0": {
+  "cg_rho_mean_all": 0.0499,
+  "cg_rho_mean_after": 0.0499,
+  "delta": 0.0,
+  "improved": "0/48"
+ },
+ "cut0.2": {
+  "cg_rho_mean_all": 0.0499,
+  "cg_rho_mean_after": 0.0597,
+  "delta": 0.0097,
+  "improved": "33/48"
+ },
+ "cut0.3": {
+  "cg_rho_mean_all": 0.0499,
+  "cg_rho_mean_after": 0.0601,
+  "delta": 0.0101,
+  "improved": "34/48"
+ },
+ "cut0.5": {
+  "cg_rho_mean_all": 0.0499,
+  "cg_rho_mean_after": 0.0544,
+  "delta": 0.0045,
+  "improved": "24/48"
+ },
+ "hi_disagree_cg_rho": 0.0221,
+ "lo_disagree_cg_rho": 0.0601,
+ "hi_disagree_taegeuk_rho": 0.1203,
+ "hi_disagree_cellgemma_rho": 0.0221,
+ "all_taegeuk_rho": 0.0821,
+ "all_cellgemma_rho": 0.0499
+}

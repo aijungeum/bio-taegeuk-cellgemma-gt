@@ -47,7 +47,10 @@ __pycache__/
 # ── 
 output/
 log/
+log
+spec
 spec/ 
 ref/ 
+paper_sub
 paper_sub/ 
 

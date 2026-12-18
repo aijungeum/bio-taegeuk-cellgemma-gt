@@ -1,0 +1,23 @@
+[package]
+name = "taegeuk-bio-cli"
+version = "0.1.0"
+edition = "2021"
+authors = ["KYG <aijungeum.com> <aijungeum@gmail.com>"]
+license = "MIT"
+repository = "https://github.com/aijungeum/bio-taegeuk-cellgemma-gt"
+description = "Taegeuk bio engine CLI — SMILES batch scoring, trit/weight dumps"
+
+[[bin]]
+name = "taegeuk-bio-cli"
+path = "src/main.rs"
+
+[dependencies]
+taegeuk-bio-core = { path = "../core" }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+rayon = "1.12.0"
+memmap2 = "0.9"
+pollster = "0.3"
+
+[target.'cfg(target_os = "macos")'.dependencies]
+metal = "0.33.0"

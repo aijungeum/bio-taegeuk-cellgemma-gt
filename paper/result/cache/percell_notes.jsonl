@@ -1,0 +1,50 @@
+{"cell": "A-172", "organ": "CNS/Brain", "n": 1113, "taegeuk": 0.0848, "cellgemma": 0.0562, "combined": 0.0853, "flags": [], "ts": "12-17 23:12"}
+{"cell": "A-427", "organ": "Lung", "n": 1113, "taegeuk": 0.1129, "cellgemma": 0.0486, "combined": 0.0841, "flags": [], "ts": "12-17 23:12"}
+{"cell": "A498", "organ": "Kidney", "n": 1113, "taegeuk": 0.0958, "cellgemma": 0.0713, "combined": 0.1021, "flags": [], "ts": "12-17 23:12"}
+{"cell": "AN3 CA", "organ": "Uterus", "n": 1110, "taegeuk": 0.0603, "cellgemma": 0.0468, "combined": 0.07, "flags": [], "ts": "12-17 23:12"}
+{"cell": "AsPC-1", "organ": "Pancreas", "n": 1113, "taegeuk": 0.1057, "cellgemma": 0.0434, "combined": 0.0731, "flags": [], "ts": "12-17 23:12"}
+{"cell": "BT-474", "organ": "Breast", "n": 1112, "taegeuk": 0.0492, "cellgemma": 0.0489, "combined": 0.0533, "flags": [], "ts": "12-17 23:12"}
+{"cell": "C-33 A", "organ": "Cervix", "n": 1113, "taegeuk": 0.0372, "cellgemma": -0.006, "combined": 0.0075, "flags": ["CG붕괴"], "ts": "12-17 23:12"}
+{"cell": "C32", "organ": "Skin", "n": 1113, "taegeuk": 0.0971, "cellgemma": 0.0366, "combined": 0.0583, "flags": [], "ts": "12-17 23:12"}
+{"cell": "CFPAC-1", "organ": "Pancreas", "n": 1113, "taegeuk": 0.0932, "cellgemma": 0.008, "combined": 0.0327, "flags": ["CG붕괴"], "ts": "12-17 23:12"}
+{"cell": "CHP-212", "organ": "Peripheral Nervous System", "n": 1111, "taegeuk": 0.0915, "cellgemma": 0.0116, "combined": 0.0404, "flags": [], "ts": "12-17 23:12"}
+{"cell": "COLO 205", "organ": "Bowel", "n": 1113, "taegeuk": 0.0943, "cellgemma": 0.0424, "combined": 0.0687, "flags": [], "ts": "12-17 23:12"}
+{"cell": "HCT15", "organ": "Bowel", "n": 1113, "taegeuk": 0.0986, "cellgemma": 0.0484, "combined": 0.0746, "flags": [], "ts": "12-17 23:12"}
+{"cell": "HEC-1-A", "organ": "Uterus", "n": 1113, "taegeuk": 0.0755, "cellgemma": 0.0073, "combined": 0.0404, "flags": ["CG붕괴"], "ts": "12-17 23:12"}
+{"cell": "HOP62", "organ": "Lung", "n": 1113, "taegeuk": 0.0982, "cellgemma": 0.1435, "combined": 0.1636, "flags": ["CG우세"], "ts": "12-17 23:37"}
+{"cell": "HS-578T", "organ": "Breast", "n": 1113, "taegeuk": 0.0803, "cellgemma": 0.1279, "combined": 0.146, "flags": ["CG우세"], "ts": "12-17 23:46"}
+{"cell": "HT-29", "organ": "Bowel", "n": 1113, "taegeuk": 0.1031, "cellgemma": 0.0552, "combined": 0.0954, "flags": [], "ts": "12-18 00:02"}
+{"cell": "HepG2_C3A", "organ": "Liver", "n": 1113, "taegeuk": 0.0693, "cellgemma": 0.0793, "combined": 0.0982, "flags": ["CG우세"], "ts": "12-18 00:20"}
+{"cell": "Hs 766T", "organ": "Pancreas", "n": 1112, "taegeuk": 0.0714, "cellgemma": 0.0759, "combined": 0.0896, "flags": ["CG우세"], "ts": "12-18 00:28"}
+{"cell": "J82", "organ": "Bladder/Urinary Tract", "n": 1113, "taegeuk": 0.1115, "cellgemma": 0.1017, "combined": 0.1268, "flags": [], "ts": "12-18 00:37"}
+{"cell": "KATO III", "organ": "Esophagus/Stomach", "n": 1113, "taegeuk": 0.0723, "cellgemma": 0.0796, "combined": 0.1033, "flags": ["CG우세"], "ts": "12-18 00:54"}
+{"cell": "LOX-IMVI", "organ": "Skin", "n": 1113, "taegeuk": 0.0866, "cellgemma": 0.0403, "combined": 0.0698, "flags": [], "ts": "12-18 01:03"}
+{"cell": "LS 180", "organ": "Bowel", "n": 1113, "taegeuk": 0.0853, "cellgemma": 0.0207, "combined": 0.0555, "flags": [], "ts": "12-18 01:12"}
+{"cell": "LoVo", "organ": "Bowel", "n": 1113, "taegeuk": 0.1081, "cellgemma": 0.0524, "combined": 0.0945, "flags": [], "ts": "12-18 01:30"}
+{"cell": "MIA PaCa-2", "organ": "Pancreas", "n": 1112, "taegeuk": 0.079, "cellgemma": 0.0674, "combined": 0.0889, "flags": [], "ts": "12-18 01:39"}
+{"cell": "NCI-H1573", "organ": "Lung", "n": 1113, "taegeuk": 0.0801, "cellgemma": 0.0405, "combined": 0.059, "flags": [], "ts": "12-18 01:56"}
+{"cell": "NCI-H1792", "organ": "Lung", "n": 1112, "taegeuk": 0.093, "cellgemma": 0.0116, "combined": 0.0468, "flags": [], "ts": "12-18 02:06"}
+{"cell": "NCI-H2030", "organ": "Lung", "n": 1113, "taegeuk": 0.072, "cellgemma": 0.0756, "combined": 0.0991, "flags": ["CG우세"], "ts": "12-18 02:15"}
+{"cell": "NCI-H2122", "organ": "Lung", "n": 659, "taegeuk": 0.0201, "cellgemma": 0.1278, "combined": 0.1175, "flags": ["CG우세", "n짧음659"], "ts": "12-18 02:33"}
+{"cell": "NCI-H23", "organ": "Lung", "n": 1112, "taegeuk": 0.1123, "cellgemma": 0.0663, "combined": 0.1008, "flags": [], "ts": "12-18 02:42"}
+{"cell": "NCI-H2347", "organ": "Lung", "n": 1112, "taegeuk": 0.0756, "cellgemma": 0.0323, "combined": 0.0607, "flags": [], "ts": "12-18 03:01"}
+{"cell": "NCI-H460", "organ": "Lung", "n": 1113, "taegeuk": 0.0908, "cellgemma": 0.0198, "combined": 0.0512, "flags": [], "ts": "12-18 03:10"}
+{"cell": "NCI-H596", "organ": "Lung", "n": 46, "taegeuk": -0.0056, "cellgemma": -0.0742, "combined": -0.0753, "flags": ["태극양성붕괴", "CG붕괴", "n짧음46"], "ts": "12-18 03:20"}
+{"cell": "NCI-H661", "organ": "Lung", "n": 1111, "taegeuk": 0.0326, "cellgemma": 0.0897, "combined": 0.0966, "flags": ["CG우세"], "ts": "12-18 03:40"}
+{"cell": "PANC-1", "organ": "Pancreas", "n": 1112, "taegeuk": 0.0997, "cellgemma": 0.081, "combined": 0.1202, "flags": [], "ts": "12-18 03:40"}
+{"cell": "Panc 03.27", "organ": "Pancreas", "n": 1113, "taegeuk": 0.0899, "cellgemma": 0.0341, "combined": 0.0569, "flags": [], "ts": "12-18 03:59"}
+{"cell": "RKO", "organ": "Bowel", "n": 1113, "taegeuk": 0.1063, "cellgemma": 0.0647, "combined": 0.0932, "flags": [], "ts": "12-18 04:09"}
+{"cell": "RPMI-7951", "organ": "Skin", "n": 1113, "taegeuk": 0.0732, "cellgemma": 0.0096, "combined": 0.0257, "flags": ["CG붕괴"], "ts": "12-18 04:19"}
+{"cell": "SHP-77", "organ": "Lung", "n": 1113, "taegeuk": 0.0896, "cellgemma": 0.0636, "combined": 0.0925, "flags": [], "ts": "12-18 04:29"}
+{"cell": "SK-MEL-2", "organ": "Skin", "n": 1112, "taegeuk": 0.0847, "cellgemma": 0.0636, "combined": 0.092, "flags": [], "ts": "12-18 04:50"}
+{"cell": "SNU-1", "organ": "Esophagus/Stomach", "n": 1113, "taegeuk": 0.0751, "cellgemma": 0.0199, "combined": 0.0478, "flags": [], "ts": "12-18 05:00"}
+{"cell": "SNU-423", "organ": "Liver", "n": 1113, "taegeuk": 0.103, "cellgemma": 0.0524, "combined": 0.0841, "flags": [], "ts": "12-18 05:10"}
+{"cell": "SW 1088", "organ": "CNS/Brain", "n": 1068, "taegeuk": 0.0242, "cellgemma": -0.0014, "combined": -0.001, "flags": ["CG붕괴"], "ts": "12-18 05:21"}
+{"cell": "SW 1271", "organ": "Lung", "n": 1079, "taegeuk": 0.0517, "cellgemma": 0.04, "combined": 0.0496, "flags": [], "ts": "12-18 05:32"}
+{"cell": "SW 900", "organ": "Lung", "n": 1113, "taegeuk": 0.0933, "cellgemma": 0.0512, "combined": 0.0748, "flags": [], "ts": "12-18 05:42"}
+{"cell": "SW1417", "organ": "Bowel", "n": 1113, "taegeuk": 0.048, "cellgemma": -0.0927, "combined": -0.0602, "flags": ["CG붕괴"], "ts": "12-18 06:03"}
+{"cell": "SW48", "organ": "Bowel", "n": 1113, "taegeuk": 0.0596, "cellgemma": 0.0364, "combined": 0.0527, "flags": [], "ts": "12-18 06:14"}
+{"cell": "SW480", "organ": "Bowel", "n": 1113, "taegeuk": 0.1216, "cellgemma": 0.0204, "combined": 0.0616, "flags": [], "ts": "12-18 06:24"}
+{"cell": "hTERT-HPNE", "organ": "Pancreas", "n": 1113, "taegeuk": 0.0753, "cellgemma": 0.057, "combined": 0.0772, "flags": [], "ts": "12-18 06:34"}
+{"cell": "A549", "organ": "Lung", "n": 1113, "taegeuk": 0.0997, "cellgemma": 0.0769, "combined": 0.107, "flags": [], "ts": "12-18 07:0x"}
+{"cell": "H4", "organ": "CNS/Brain", "n": 1112, "taegeuk": 0.0774, "cellgemma": 0.1282, "combined": 0.1461, "flags": ["CG우세"], "ts": "12-18 12:05"}

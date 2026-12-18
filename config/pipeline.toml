@@ -1,0 +1,57 @@
+# pipeline.toml — 모델·데이터 경로 (ROOT 기준 상대경로)
+
+[paths]
+# CellGemma  
+model_dir = "model/cellgemma-e4b"
+
+# Tahoe-100M 루트 (metadata/, obs 등) Hugging Face (tahoebio/Tahoe-100M)
+tahoe_dir = "data/Tahoe-100M/tahoebio/Tahoe-100M"
+
+# GT 캐시 (conditions.parquet 등 — 파이프라인 캐시, output/cache)
+gt_cache_dir = "output/cache/gt_cache"
+# 세포주 대조군 (CVCL json — case1 cell_controls)
+cell_controls_dir = "data/cell_controls"
+
+# 검증 데이터
+bench_dir = "data/bench"       # bench_pdb_ef1 등 검증 벤치 입력
+pkis2_dir = "data/pkis2"
+pdb_targets_dir = "data/pdb_targets"
+l1000_dir = "data/L1000"   # clue.io 
+
+# 파이프라인 캐시 (빌드 과정 산물 — output/cache. 재생성 가능)
+cache_dir = "output/cache"
+# 스캔 산출 (파이프라인 출력 → output/)
+scan_dir = "output/cells_scan"
+decoder_dir = "output/cache/decoder_cells"
+
+# 엔진 바이너리 (cargo build --release 산출)
+engine_bin = "taegeuk-bio-engine/target/release/taegeuk-bio-cli"
+
+[scan]
+batch = 24
+max_tokens = 1024
+temp = 0.7
+smoke_calls = 20        # smoke 모드: 세포주당 생성 콜 수
+smoke_rows_required = 1130   # "완료 세포주" 판정 행수 (all 모드)
+
+[funnel]
+top_frac = 0.01
+
+
+
+
+# L1000 
+# ├── cellinfo_beta.txt
+# ├── compoundinfo_beta.txt
+# ├── geneinfo_beta.txt
+# ├── l1000_gold_index.parquet
+# ├── l1000_index_summary.json
+# ├── l1000_opt_w.npy
+# ├── l1000_refined.json
+# ├── l1000_scored.parquet
+# ├── l1000_validation.json
+# ├── l1000_weight_search.json
+# ├── l1000_weight_split.json
+# ├── level5_beta_trt_cp_n720216x12328.gctx
+# └── siginfo_beta.txt
+

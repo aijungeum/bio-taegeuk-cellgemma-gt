@@ -1,0 +1,9 @@
+{
+ "cell": "NCI-H596",
+ "n_sig": 23,
+ "source": "L1000 gold 23서명",
+ "rho_effect_tristate": null,
+ "rho_fitness_centroid": 0.2571,
+ "gt_abs_mean": 0.272,
+ "gt_abs_mean_ref3": 0.33
+}

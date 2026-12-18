@@ -1,0 +1,16 @@
+[package]
+name = "taegeuk-bio-python"
+version = "0.1.0"
+edition = "2021"
+authors = ["KYG <aijungeum.com> <aijungeum@gmail.com>"]
+license = "MIT"
+repository = "https://github.com/aijungeum/bio-taegeuk-cellgemma-gt"
+description = "taegeuk_bio — Python ctypes bindings for the Taegeuk bio engine (cdylib)"
+
+[lib]
+name = "taegeuk_bio_engine"
+crate-type = ["cdylib"]
+
+[dependencies]
+taegeuk-bio-core = { path = "../core" }
+rayon = "1.12.0"

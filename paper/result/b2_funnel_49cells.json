@@ -1,0 +1,43 @@
+{
+ "n_cells": 49,
+ "n_conditions": 51809,
+ "Ks": {
+  "0.05": {
+   "recall_top10_mean": 0.1029,
+   "inner_cg_rho_mean": 0.0477,
+   "inner_cg_rho_sd": 0.0421,
+   "inner_n_mean": 1006.2,
+   "full_cg_rho": 0.0586
+  },
+  "0.1": {
+   "recall_top10_mean": 0.1029,
+   "inner_cg_rho_mean": 0.0477,
+   "inner_cg_rho_sd": 0.0421,
+   "inner_n_mean": 1006.2,
+   "full_cg_rho": 0.0586
+  },
+  "0.25": {
+   "recall_top10_mean": 0.1029,
+   "inner_cg_rho_mean": 0.0477,
+   "inner_cg_rho_sd": 0.0421,
+   "inner_n_mean": 1006.2,
+   "full_cg_rho": 0.0586
+  },
+  "0.5": {
+   "recall_top10_mean": 0.1029,
+   "inner_cg_rho_mean": 0.0477,
+   "inner_cg_rho_sd": 0.0421,
+   "inner_n_mean": 1006.2,
+   "full_cg_rho": 0.0586
+  },
+  "1.0": {
+   "recall_top10_mean": 0.1008,
+   "inner_cg_rho_mean": 0.0457,
+   "inner_cg_rho_sd": 0.0424,
+   "inner_n_mean": 1057.3,
+   "full_cg_rho": 0.0586
+  }
+ },
+ "wilcoxon_p_K10_vs_full": 0.0652781933846569,
+ "n_cells_inner_pos_K10": 44
+}

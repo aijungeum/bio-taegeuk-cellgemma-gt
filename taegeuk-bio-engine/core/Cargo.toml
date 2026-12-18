@@ -1,0 +1,24 @@
+[package]
+name = "taegeuk-bio-core"
+version = "0.1.0"
+edition = "2021"
+authors = ["KYG <aijungeum.com> <aijungeum@gmail.com>"]
+license = "MIT"
+repository = "https://github.com/aijungeum/bio-taegeuk-cellgemma-gt"
+description = "Taegeuk dual-base bio scoring engine core — SMILES 72-trit encoding and scoring rlib"
+
+[lib]
+name = "taegeuk_bio_core"
+crate-type = ["rlib"]
+
+[dependencies]
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+rayon = "1.12.0"
+wide = "1.7.1"
+wgpu = "31.0.1"
+bytemuck = { version = "1.25.2", features = ["derive"] }
+pollster = "0.3"
+
+[target.'cfg(target_os = "macos")'.dependencies]
+metal = "0.33.0"

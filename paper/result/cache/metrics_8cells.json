@@ -1,0 +1,310 @@
+{
+ "per_cell": {
+  "A-172": {
+   "n": 1113,
+   "taegeuk": 0.0848,
+   "cellgemma": 0.0562,
+   "combined": 0.0853
+  },
+  "A-427": {
+   "n": 1113,
+   "taegeuk": 0.1129,
+   "cellgemma": 0.0486,
+   "combined": 0.0841
+  },
+  "A498": {
+   "n": 1113,
+   "taegeuk": 0.0958,
+   "cellgemma": 0.0713,
+   "combined": 0.1021
+  },
+  "A549": {
+   "n": 1113,
+   "taegeuk": 0.0997,
+   "cellgemma": 0.0769,
+   "combined": 0.107
+  },
+  "AN3 CA": {
+   "n": 1110,
+   "taegeuk": 0.0603,
+   "cellgemma": 0.0468,
+   "combined": 0.07
+  },
+  "AsPC-1": {
+   "n": 1113,
+   "taegeuk": 0.1057,
+   "cellgemma": 0.0434,
+   "combined": 0.0731
+  },
+  "BT-474": {
+   "n": 1112,
+   "taegeuk": 0.0492,
+   "cellgemma": 0.0489,
+   "combined": 0.0533
+  },
+  "C-33 A": {
+   "n": 1113,
+   "taegeuk": 0.0372,
+   "cellgemma": -0.006,
+   "combined": 0.0075
+  },
+  "C32": {
+   "n": 1113,
+   "taegeuk": 0.0971,
+   "cellgemma": 0.0366,
+   "combined": 0.0583
+  },
+  "CFPAC-1": {
+   "n": 1113,
+   "taegeuk": 0.0932,
+   "cellgemma": 0.008,
+   "combined": 0.0327
+  },
+  "CHP-212": {
+   "n": 1111,
+   "taegeuk": 0.0915,
+   "cellgemma": 0.0116,
+   "combined": 0.0404
+  },
+  "COLO 205": {
+   "n": 1113,
+   "taegeuk": 0.0943,
+   "cellgemma": 0.0424,
+   "combined": 0.0687
+  },
+  "H4": {
+   "n": 1112,
+   "taegeuk": 0.0774,
+   "cellgemma": 0.1282,
+   "combined": 0.1461
+  },
+  "HCT15": {
+   "n": 1113,
+   "taegeuk": 0.0986,
+   "cellgemma": 0.0484,
+   "combined": 0.0746
+  },
+  "HEC-1-A": {
+   "n": 1113,
+   "taegeuk": 0.0755,
+   "cellgemma": 0.0073,
+   "combined": 0.0404
+  },
+  "HOP62": {
+   "n": 1113,
+   "taegeuk": 0.0982,
+   "cellgemma": 0.1435,
+   "combined": 0.1636
+  },
+  "HS-578T": {
+   "n": 1113,
+   "taegeuk": 0.0803,
+   "cellgemma": 0.1279,
+   "combined": 0.146
+  },
+  "HT-29": {
+   "n": 1113,
+   "taegeuk": 0.1031,
+   "cellgemma": 0.0552,
+   "combined": 0.0954
+  },
+  "HepG2_C3A": {
+   "n": 1113,
+   "taegeuk": 0.0693,
+   "cellgemma": 0.0793,
+   "combined": 0.0982
+  },
+  "Hs 766T": {
+   "n": 1112,
+   "taegeuk": 0.0714,
+   "cellgemma": 0.0759,
+   "combined": 0.0896
+  },
+  "J82": {
+   "n": 1113,
+   "taegeuk": 0.1115,
+   "cellgemma": 0.1017,
+   "combined": 0.1268
+  },
+  "KATO III": {
+   "n": 1113,
+   "taegeuk": 0.0723,
+   "cellgemma": 0.0796,
+   "combined": 0.1033
+  },
+  "LOX-IMVI": {
+   "n": 1113,
+   "taegeuk": 0.0866,
+   "cellgemma": 0.0403,
+   "combined": 0.0698
+  },
+  "LS 180": {
+   "n": 1113,
+   "taegeuk": 0.0853,
+   "cellgemma": 0.0207,
+   "combined": 0.0555
+  },
+  "LoVo": {
+   "n": 1113,
+   "taegeuk": 0.1081,
+   "cellgemma": 0.0524,
+   "combined": 0.0945
+  },
+  "MIA PaCa-2": {
+   "n": 1112,
+   "taegeuk": 0.079,
+   "cellgemma": 0.0674,
+   "combined": 0.0889
+  },
+  "NCI-H1573": {
+   "n": 1113,
+   "taegeuk": 0.0801,
+   "cellgemma": 0.0405,
+   "combined": 0.059
+  },
+  "NCI-H1792": {
+   "n": 1112,
+   "taegeuk": 0.093,
+   "cellgemma": 0.0116,
+   "combined": 0.0468
+  },
+  "NCI-H2030": {
+   "n": 1113,
+   "taegeuk": 0.072,
+   "cellgemma": 0.0756,
+   "combined": 0.0991
+  },
+  "NCI-H2122": {
+   "n": 659,
+   "taegeuk": 0.0201,
+   "cellgemma": 0.1278,
+   "combined": 0.1175
+  },
+  "NCI-H23": {
+   "n": 1112,
+   "taegeuk": 0.1123,
+   "cellgemma": 0.0663,
+   "combined": 0.1008
+  },
+  "NCI-H2347": {
+   "n": 1112,
+   "taegeuk": 0.0756,
+   "cellgemma": 0.0323,
+   "combined": 0.0607
+  },
+  "NCI-H460": {
+   "n": 1113,
+   "taegeuk": 0.0908,
+   "cellgemma": 0.0198,
+   "combined": 0.0512
+  },
+  "NCI-H596": {
+   "n": 46,
+   "taegeuk": -0.0056,
+   "cellgemma": -0.0742,
+   "combined": -0.0753
+  },
+  "NCI-H661": {
+   "n": 1111,
+   "taegeuk": 0.0326,
+   "cellgemma": 0.0897,
+   "combined": 0.0966
+  },
+  "PANC-1": {
+   "n": 1112,
+   "taegeuk": 0.0997,
+   "cellgemma": 0.081,
+   "combined": 0.1202
+  },
+  "Panc 03.27": {
+   "n": 1113,
+   "taegeuk": 0.0899,
+   "cellgemma": 0.0341,
+   "combined": 0.0569
+  },
+  "RKO": {
+   "n": 1113,
+   "taegeuk": 0.1063,
+   "cellgemma": 0.0647,
+   "combined": 0.0932
+  },
+  "RPMI-7951": {
+   "n": 1113,
+   "taegeuk": 0.0732,
+   "cellgemma": 0.0096,
+   "combined": 0.0257
+  },
+  "SHP-77": {
+   "n": 1113,
+   "taegeuk": 0.0896,
+   "cellgemma": 0.0636,
+   "combined": 0.0925
+  },
+  "SK-MEL-2": {
+   "n": 1112,
+   "taegeuk": 0.0847,
+   "cellgemma": 0.0636,
+   "combined": 0.092
+  },
+  "SNU-1": {
+   "n": 1113,
+   "taegeuk": 0.0751,
+   "cellgemma": 0.0199,
+   "combined": 0.0478
+  },
+  "SNU-423": {
+   "n": 1113,
+   "taegeuk": 0.103,
+   "cellgemma": 0.0524,
+   "combined": 0.0841
+  },
+  "SW 1088": {
+   "n": 1068,
+   "taegeuk": 0.0242,
+   "cellgemma": -0.0014,
+   "combined": -0.001
+  },
+  "SW 1271": {
+   "n": 1079,
+   "taegeuk": 0.0517,
+   "cellgemma": 0.04,
+   "combined": 0.0496
+  },
+  "SW 900": {
+   "n": 1113,
+   "taegeuk": 0.0933,
+   "cellgemma": 0.0512,
+   "combined": 0.0748
+  },
+  "SW1417": {
+   "n": 1113,
+   "taegeuk": 0.048,
+   "cellgemma": -0.0927,
+   "combined": -0.0602
+  },
+  "SW48": {
+   "n": 1113,
+   "taegeuk": 0.0596,
+   "cellgemma": 0.0364,
+   "combined": 0.0527
+  },
+  "SW480": {
+   "n": 1113,
+   "taegeuk": 0.1216,
+   "cellgemma": 0.0204,
+   "combined": 0.0616
+  },
+  "hTERT-HPNE": {
+   "n": 1113,
+   "taegeuk": 0.0753,
+   "cellgemma": 0.057,
+   "combined": 0.0772
+  }
+ },
+ "pooled": {
+  "n_conditions": 54034,
+  "taegeuk": 0.0666,
+  "cellgemma": 0.0678,
+  "combined": 0.0865
+ }
+}

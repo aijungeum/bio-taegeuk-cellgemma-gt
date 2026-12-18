@@ -1,0 +1,15 @@
+{
+ "n_candidates": 10000000,
+ "n_scored": 10000000,
+ "total_sec": 13.0,
+ "rate_per_sec": 771284,
+ "projected_10M_sec": 13.0,
+ "top1pct_count": 113169,
+ "top1pct_threshold": 7.0,
+ "distribution": {
+  "q50": -7.0,
+  "q90": 0.0,
+  "q99": 7.0,
+  "max": 25
+ }
+}
