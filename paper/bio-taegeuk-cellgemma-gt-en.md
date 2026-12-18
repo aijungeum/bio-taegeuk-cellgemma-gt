@@ -7,7 +7,7 @@ Ground-truth benchmark: Tahoe-100M
 - Repository: https://github.com/aijungeum/bio-taegeuk-cellgemma-gt
 - Date: December 18, 2026
 
-> **Breakthrough Achievement:** Consistency was confirmed on L1000 solely through platform-specific weight tuning — empirically demonstrating that the Taegeuk principle is a platform-independent, deterministic principle.
+> **Breakthrough Achievement:** Consistency was confirmed on L1000 solely through platform-specific weight tuning — empirically demonstrating that the Taegeuk Dual-radix principle is a platform-independent, deterministic principle.
 
 ## Abstract
 
