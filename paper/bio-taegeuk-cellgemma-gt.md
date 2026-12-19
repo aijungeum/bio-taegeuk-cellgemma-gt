@@ -57,7 +57,7 @@ LLM(CellGemma)은 약물 perturbation의 전사 반응을 예측할 수 있지�
 - **표현**: SMILES → 72트릿(나선팔 60 = 분자 구조, 중심축 12 = 경보 플래그: PAINS·toxic 등).  
 - **채널 분리**: 한 번의 채점 패스가 두 점수를 출력한다(Rust rayon).  
   - `fitness` — 청정도·활성 축(가산 결합, variant 따름).  
-  - `effect_score` — GT 반응 크기 축. **no_toxic 팔 × C9 tristate**(경보 → −1, 그 외 0) 고정.  
+  - `effect_score` — GT 반응 크기 축. **no_toxic 나선팔 × C9 tristate**(경보 → −1, 그 외 0) 고정.  
 - **결합 점수** = z(태극 effect_score) + z(CellGemma 패널 점수), 세포주 내 표준화, 1:1.  
 
 ### 2.2 데이터  

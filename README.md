@@ -49,9 +49,8 @@ cellgemma-taegeuk-pipeline/   스캔·디코딩·퍼널·게이트·L1000 Python
 data/                         참조 데이터
 model/                        CellGemma 모델 링크: e4b 원본 (bf16 직접 로드 + 디코더·컨트롤 자원)
 output/                       파이프라인 빌드 산출
-output/cache/                 원본 캐시 링크 (빌드·분석 중간산물 — 이관전 case1)
+output/cache/                 원본 캐시 링크 (빌드·분석 중간산물)
 paper/                        정식 논문
-paper_sub/                    중간 논문·README 주석 (부연 자료)
 ```
 
 ## 예제 앱 2종 + 속도 실측 (1분 약식, 2026-12-18)
